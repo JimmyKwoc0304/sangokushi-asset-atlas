@@ -1,0 +1,255 @@
+# 三国志系列素材分类学（受控词表）
+# 说明：本文件是全部作品的共享词表；每部作品实际启用哪些子类，见 works/sgXX/catalog.json
+schema: sangokushi-asset-atlas/taxonomy@1
+
+meta:
+  title: 光荣《三国志》系列 1-14 素材图谱 · 受控词表
+  scope: コーエー（光荣）/ コーエーテクモ 发行的正传《三國志 I-XIV》
+  language_keys: [zh-Hans, ja, en]
+  id_rule: "作品 SG{01-14} · 类目 C{01-08} · 子类 C{类}-{序号} · 条目 SG{作}.C{类}-{子类}.{0001}"
+  path_rule: "assets/sg{作}/{类目目录}/{子类目录}/{条目ID}__{名称}.{ext}"
+
+categories:
+  - id: C01
+    zh: 人物像
+    ja: 人物画像
+    en: Character Portraits
+    definition: 一切以「单个人物」为主体的图像资产：头像、立绘、差分、捏人部件。
+    design_value: 决定玩家对武将的第一识别，是系列跨代辨识度最高的资产。
+    subcategories:
+      - id: C01-01
+        zh: 武将头像
+        ja: 武将顔
+        en: General Portrait
+        definition: 单人方形头像，用于名鉴、选择列表、对话与情报栏。
+        forms: [小方图 32×32 ~ 64×64（早期）, 256×256 以上（高清期）]
+      - id: C01-02
+        zh: 半身·全身立绘
+        ja: 立ち絵
+        en: Waist-up / Full-body Art
+        definition: 对话与剧情用的大尺寸角色立绘，非头像裁切。
+        forms: [透明底 PNG, 半身/全身]
+      - id: C01-03
+        zh: 表情·状态差分
+        ja: 表情差分
+        en: Expression Variants
+        definition: 同一角色的多表情、受伤、怒/喜等状态差分帧。
+        forms: [同构图多张差分包]
+      - id: C01-04
+        zh: 新武将组件
+        ja: 新武将パーツ
+        en: Custom Officer Parts
+        definition: 新武将/捏人系统的头像部件、发型、配色层。
+        forms: [部件图层, 调色板]
+
+  - id: C02
+    zh: 地图与场景
+    ja: マップ・場景
+    en: Maps & Environments
+    definition: 战略层与战场层的空间资产：大地图、都市外观、战场地形、室内场景。
+    design_value: 承载战略信息（地形、势力、距离）的图形化表达。
+    subcategories:
+      - id: C02-01
+        zh: 战略大地图
+        ja: 戦略マップ
+        en: Strategic World Map
+        definition: 全图或区域图，含地形、都市点、势力色覆盖层。
+        forms: [瓦片集 + 拼合全图, 3D 地形网格（后期）]
+      - id: C02-02
+        zh: 城市·据点外观
+        ja: 都市・拠点
+        en: City / Stronghold Exterior
+        definition: 都市、关隘、港口在地图上的图标或模型。
+        forms: [地图图标, 3D 城池模型]
+      - id: C02-03
+        zh: 战场地图
+        ja: 戦場マップ
+        en: Battlefield Map
+        definition: 野战/攻城战场的地形、格子、障碍层。
+        forms: [格子/六角格地形集, 战场全景图]
+      - id: C02-04
+        zh: 内政·室内场景
+        ja: 内政・室内背景
+        en: Domestic / Interior Scene
+        definition: 都市内景、评定间、酒馆、自宅等背景。
+        forms: [单幅背景图]
+
+  - id: C03
+    zh: 战斗单位与演出
+    ja: 部隊・戦闘演出
+    en: Battle Units & Effects
+    definition: 战场上的可动单位、兵种符号、器械与打击演出。
+    design_value: 兵种克制与阵形的「可读性」全靠这套资产。
+    subcategories:
+      - id: C03-01
+        zh: 部队·士兵精灵
+        ja: 部隊スプライト
+        en: Troop / Soldier Sprites
+        definition: 小人、骑兵、枪兵等部队单位及其行走/攻击帧。
+        forms: [序列帧, 3D 模型]
+      - id: C03-02
+        zh: 兵种·阵形图标
+        ja: 兵科・陣形アイコン
+        en: Unit Type & Formation Icons
+        definition: 兵种、阵形、克制关系用的符号与图标。
+        forms: [小图标 16×16 ~ 48×48]
+      - id: C03-03
+        zh: 兵器·攻城器械
+        ja: 兵器・攻城兵器
+        en: Siege Engines & Weapons
+        definition: 冲车、井阗、投石车、楼船等战场器械。
+        forms: [战场单位图, 模型]
+      - id: C03-04
+        zh: 战斗特效·动画帧
+        ja: 戦闘エフェクト
+        en: Battle VFX & Cut-in Frames
+        definition: 攻击、计略、单捣、倒戈等演出帧与特效。
+        forms: [序列帧, 半透明叠加层]
+
+  - id: C04
+    zh: 道具与装备
+    ja: アイテム・装備
+    en: Items & Equipment
+    definition: 宝物、武器防具、消耗道具的图标与说明图。
+    design_value: 收集与养成系统的可见回报。
+    subcategories:
+      - id: C04-01
+        zh: 宝物·名品
+        ja: 宝物・名品
+        en: Treasures
+        definition: 玉玺、名马、名刀、书籍等独一无二的名品。
+        forms: [图标 32×32 ~ 128×128]
+      - id: C04-02
+        zh: 武器·防具
+        ja: 武器・防具
+        en: Weapons & Armor
+        definition: 可装备的武器、防具图标。
+        forms: [图标]
+      - id: C04-03
+        zh: 消耗道具
+        ja: 消費アイテム
+        en: Consumables
+        definition: 札、兵符、锦囊、酒等一次性道具。
+        forms: [图标]
+
+  - id: C05
+    zh: 界面UI
+    ja: インターフェース
+    en: User Interface
+    definition: 界面框架、面板、按钮、图标、光标、边框等一切玩法外壳资产。
+    design_value: 信息密度与命令层级的直接体现，改版成本最高。
+    subcategories:
+      - id: C05-01
+        zh: 标题·主菜单
+        ja: タイトル・メインメニュー
+        en: Title & Main Menu
+        definition: 标题画面、主菜单、存档/读档界面。
+        forms: [整屏背景 + 按钮]
+      - id: C05-02
+        zh: 内政·都市界面
+        ja: 内政・都市画面
+        en: Domestic / City Screen
+        definition: 都市经营、开发、设施、人口面板。
+        forms: [面板布局图, 按钮组]
+      - id: C05-03
+        zh: 军事·人事·外交界面
+        ja: 軍事・人事・外交画面
+        en: Military / Personnel / Diplomacy Screen
+        definition: 编成、出阵、登用、外交、名鉴等非内政面板。
+        forms: [面板布局图, 列表控件]
+      - id: C05-04
+        zh: 通用图标·光标·边框
+        ja: 共通アイコン・カーソル・枠
+        en: Common Icons, Cursors & Frames
+        definition: 可复用的小图标、鼠标/手柄光标、九宫格边框、数值符号。
+        forms: [图集 sprite sheet, 九宫格]
+
+  - id: C06
+    zh: 事件CG与影像
+    ja: イベントCG・映像
+    en: Event CG & Cutscenes
+    definition: 叙事性的整幅画面与影像：历史事件、个人剧情、片头过场。
+    design_value: 把数据事件「翻译成记忆点」的高成本资产。
+    subcategories:
+      - id: C06-01
+        zh: 历史事件CG
+        ja: 歴史事件CG
+        en: Historical Event CG
+        definition: 桃园结义、赤壁、三顾茅庐等史实/演义事件插图。
+        forms: [整幅 CG 1024×768 及以上]
+      - id: C06-02
+        zh: 个人剧情·英杰传CG
+        ja: 個人シナリオ・英傑伝CG
+        en: Personal Story / Hero Mode CG
+        definition: 扮演武将或英杰传模式专用剧情演出。
+        forms: [整幅 CG, 立绘 + 背景组合]
+      - id: C06-03
+        zh: 片头·过场影像
+        ja: オープニング・ムービー
+        en: Opening & Cutscene Video
+        definition: OP、结局、过场动画及其截帧。
+        forms: [视频, 关键帧截图]
+
+  - id: C07
+    zh: 音频
+    ja: サウンド
+    en: Audio
+    definition: 音乐、音效、语音、主题歌。
+    design_value: 年代感与战场气质的另一半，跨代复用率低。
+    subcategories:
+      - id: C07-01
+        zh: BGM
+        ja: BGM
+        en: Background Music
+        definition: 战略、战斗、事件、结局配乐。
+        forms: [FM/PSG 音源（早期）, PCM/CD 音轨（后期）]
+      - id: C07-02
+        zh: 音效SFX
+        ja: 効果音
+        en: Sound Effects
+        definition: 按钮、行军、马蹄、刀剑、号角等。
+        forms: [短音效 WAV/ADPCM]
+      - id: C07-03
+        zh: 语音
+        ja: ボイス
+        en: Voice
+        definition: 武将台词、单捣呐喊、事件配音。
+        forms: [语音文件]
+      - id: C07-04
+        zh: 主题歌·片头曲
+        ja: 主題歌
+        en: Theme Song
+        definition: 主题曲、片尾曲、宣传曲。
+        forms: [完整曲目]
+
+  - id: C08
+    zh: 文本与数据
+    ja: テキスト・データ
+    en: Text & Data
+    definition: 非图像的可读资产：武将数值、剧本表、事件文本、说明书。
+    design_value: 数值策划与文案研究的直接材料，也是 AI 最该优先读的部分。
+    subcategories:
+      - id: C08-01
+        zh: 武将数据
+        ja: 武将データ
+        en: Officer Data
+        definition: 能力值、列传、相性、忠诚、特技等。
+        forms: [表格 JSON/CSV]
+      - id: C08-02
+        zh: 剧本·势力·都市数据
+        ja: シナリオ・勢力・都市データ
+        en: Scenario / Faction / City Data
+        definition: 剧本初始配置、都市/关隘/港口、势力关系表。
+        forms: [表格 JSON/CSV]
+      - id: C08-03
+        zh: 事件文本·台词
+        ja: イベントテキスト
+        en: Event Text & Dialogue
+        definition: 事件脚本、对话、结局文本。
+        forms: [纯文本 / JSONL]
+      - id: C08-04
+        zh: 说明书·攻略资料
+        ja: マニュアル・攻略資料
+        en: Manual & Guide Material
+        definition: 包装说明书、攻略本、特典设定资料。
+        forms: [PDF / 扫描图]
